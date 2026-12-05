@@ -1,5 +1,5 @@
 FROM docker.io/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS builder
-ARG VERSION=0.6.3 # renovate: datasource=github-releases depName=lldap/lldap extractVersion=^v(?<version>.*)$
+ARG VERSION=0.6.4 # renovate: datasource=github-releases depName=lldap/lldap extractVersion=^v(?<version>.*)$
 
 WORKDIR /src
 
