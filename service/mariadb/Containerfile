@@ -1,3 +1,3 @@
-FROM docker.io/mariadb:10.11@sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71
+FROM docker.io/mariadb:13.1@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c
 ENV MARIADB_AUTO_UPGRADE=1
 USER mysql
